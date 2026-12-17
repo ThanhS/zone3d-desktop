@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "notes": "Zone3D v1.3.1: sua plugin Thu vien Revit khong hien (URL plugins bi hong khi app mo voi ?bridge=17373; nap song song, plugin loi chi ghi log, khong cache file app).",
+  "version": "1.3.2",
+  "notes": "Zone3D v1.3.2: them doi ten tung du an (bam dup ten tab hoac nut but chi tren tab/the Recent, luu ben), sua loi bam fit khung hinh khi document co node khong co hinh hoc hop le (folder/wire/node rong).",
   "requiresFullInstall": false,
   "downloadUrl": "https://github.com/ThanhS/zone3d-desktop",
   "files": [
@@ -26,7 +26,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "ecfcbaa3b6b211023b8064c444003d15cacdc1759c62b6a2351eed982e7f7520",
+      "sha256": "9661255c3f37b74717ffff98b814ce7d9053aa09f9b9e987ab0bdcb152d8e4f8",
       "size": 431
     },
     {
@@ -48,16 +48,6 @@
       "path": "dist/575.js",
       "sha256": "3e39e994927f62650b6de3ebcb616ce7be1abc9ccd8f434f4a1630c3e31f4036",
       "size": 548215
-    },
-    {
-      "path": "dist/597.css",
-      "sha256": "6c500192e0ced8d47f822b57d540244430fb8251c9c163ff2fc04d07d6f7440a",
-      "size": 57319
-    },
-    {
-      "path": "dist/597.js",
-      "sha256": "44ef4cd56d513352feb3057f90b4c392d354352d30f827b249d9c8c24d892e7a",
-      "size": 119839
     },
     {
       "path": "dist/64.js",
@@ -86,8 +76,8 @@
     },
     {
       "path": "dist/773.js",
-      "sha256": "9d5c79575c851eba800d4f188fe8464c3fc1ecce51a580802d225926126141bf",
-      "size": 87697
+      "sha256": "2b693be2ad5e7ef612138e324f1453845ddc932c64e54f0cd29b63d9fb4c5b9c",
+      "size": 90012
     },
     {
       "path": "dist/780.css",
@@ -98,6 +88,16 @@
       "path": "dist/780.js",
       "sha256": "12bebcc0e0acb15ce37a9fe0a9dc35583491d381c566b52d18ff2c114e637503",
       "size": 139
+    },
+    {
+      "path": "dist/872.css",
+      "sha256": "9579d95730e540f56b7f7f6b3323a2c872c87e58808e950d182f2611428d2a86",
+      "size": 59572
+    },
+    {
+      "path": "dist/872.js",
+      "sha256": "5f91c7aeda6f31240097637ceb9b15df4eb4adbc8984fcc6e4c2e328e30a6925",
+      "size": 122253
     },
     {
       "path": "dist/873.css",
@@ -151,8 +151,8 @@
     },
     {
       "path": "dist/main.js",
-      "sha256": "05a36b19e801d99589ab75e59ed54e61c1352b2b720d55b542bc81a0319ca88d",
-      "size": 566273
+      "sha256": "89505e45e37000c3a18d267a572f41ff84c68b106b89f1e145bb57241780e676",
+      "size": 566392
     },
     {
       "path": "dist/plugins/macro/dist/main.css",
