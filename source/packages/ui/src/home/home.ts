@@ -13,6 +13,7 @@ import {
     type RecentDocumentDTO,
 } from "@chili3d/core";
 import { a, button, collection, div, img, label, span, svg } from "@chili3d/element";
+import { renameRecentDocument, startInlineRename } from "../inlineRename";
 import style from "./home.module.css";
 import { LanguageSelector } from "./languageSelector";
 import { Navigation3DSelector } from "./navigation3DSelector";
@@ -237,26 +238,49 @@ export class Home extends HTMLElement {
     }
 
     private recentDocument(item: RecentDocumentDTO, documents: ObservableCollection<RecentDocumentDTO>) {
+        const title = span({ className: style.title, textContent: item.name });
         return div(
             {
                 className: style.document,
                 onclick: () => this.handleDocumentClick(item),
             },
             img({ className: style.img, src: item.image }),
-            this.documentDescription(item),
+            this.documentDescription(item, title),
+            this.renameIcon(item, title),
             this.deleteIcon(item, documents),
         );
     }
 
-    private documentDescription(item: RecentDocumentDTO) {
+    private documentDescription(item: RecentDocumentDTO, title: HTMLElement) {
         return div(
             { className: style.description },
-            span({ className: style.title, textContent: item.name }),
+            title,
             span({
                 className: style.date,
                 textContent: new Date(item.date).toLocaleDateString(),
             }),
         );
+    }
+
+    private renameIcon(item: RecentDocumentDTO, title: HTMLElement) {
+        return svg({
+            className: style.rename,
+            icon: "icon-edit",
+            title: I18n.translate("common.rename"),
+            onclick: (e) => {
+                e.stopPropagation();
+                startInlineRename({
+                    anchor: title,
+                    currentName: item.name,
+                    inputClassName: style.renameInput,
+                    onCommit: async (name) => {
+                        if (await renameRecentDocument(this.app, item, name)) {
+                            title.textContent = item.name;
+                        }
+                    },
+                });
+            },
+        });
     }
 
     private deleteIcon(item: RecentDocumentDTO, documents: ObservableCollection<RecentDocumentDTO>) {
