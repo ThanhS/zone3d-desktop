@@ -1,0 +1,13 @@
+{
+    "author": {
+        "name": "Zone3D"
+    },
+    "css": "dist/main.css",
+    "description": "Thu vien Revit: doc kho .RFA cuc bo (Khorevit) va chen mau parametric chinh sua duoc",
+    "engines": {
+        "chili3d": ">=0.6"
+    },
+    "main": "dist/main.js",
+    "name": "Revit Library",
+    "version": "1.0.0"
+}

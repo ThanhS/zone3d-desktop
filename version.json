@@ -1,0 +1,228 @@
+{
+  "version": "1.3.1",
+  "notes": "Zone3D v1.3.1: sua plugin Thu vien Revit khong hien (URL plugins bi hong khi app mo voi ?bridge=17373; nap song song, plugin loi chi ghi log, khong cache file app).",
+  "requiresFullInstall": false,
+  "downloadUrl": "https://github.com/ThanhS/zone3d-desktop",
+  "files": [
+    {
+      "path": "main.js",
+      "sha256": "9d981f2deaa136cd13fdc67057de3ba9c3394b1b4cad64c962e990af41195723",
+      "size": 20610
+    },
+    {
+      "path": "preload.js",
+      "sha256": "7b8986d9fdbc7822bad03990f4900ae564f3312f4737055657755ce4ac3b503f",
+      "size": 564
+    },
+    {
+      "path": "mcp-http-server.cjs",
+      "sha256": "5209441b77c040d1731942d0bc5e5103a7c25a667ae0ebecbfe520c6677b3d4c",
+      "size": 10479
+    },
+    {
+      "path": "revit-library-api.cjs",
+      "sha256": "2bca6b208cadaff8917ada88e107fe17a94e5da10757fb9a3bdb4974d172e83a",
+      "size": 4977
+    },
+    {
+      "path": "package.json",
+      "sha256": "ecfcbaa3b6b211023b8064c444003d15cacdc1759c62b6a2351eed982e7f7520",
+      "size": 431
+    },
+    {
+      "path": "dist/101.js",
+      "sha256": "72e860b46015f202b8cc394a0b17a3cb5cccfccc3dbdfac4be13f17ddebdd9bc",
+      "size": 185092
+    },
+    {
+      "path": "dist/398.js",
+      "sha256": "164180184023cd2e38253846a62501468c0eb1a09e98cccd7309e2edea55acd4",
+      "size": 2849
+    },
+    {
+      "path": "dist/489.js",
+      "sha256": "83b8f535f98cd016ea229ca637e3f1654c1ab2b075d7fcc2e0b134be057c4ac0",
+      "size": 1226
+    },
+    {
+      "path": "dist/575.js",
+      "sha256": "3e39e994927f62650b6de3ebcb616ce7be1abc9ccd8f434f4a1630c3e31f4036",
+      "size": 548215
+    },
+    {
+      "path": "dist/597.css",
+      "sha256": "6c500192e0ced8d47f822b57d540244430fb8251c9c163ff2fc04d07d6f7440a",
+      "size": 57319
+    },
+    {
+      "path": "dist/597.js",
+      "sha256": "44ef4cd56d513352feb3057f90b4c392d354352d30f827b249d9c8c24d892e7a",
+      "size": 119839
+    },
+    {
+      "path": "dist/64.js",
+      "sha256": "118e8900619f1410a63703637982586156a66e1df8010f47860e6961bea0adae",
+      "size": 322
+    },
+    {
+      "path": "dist/67.css",
+      "sha256": "e0a5dc89827c1d903b6a35cefe0af75359d087ae9f83654e6bbd33e70d02c7d6",
+      "size": 9018
+    },
+    {
+      "path": "dist/67.js",
+      "sha256": "11ba8a995b16558d233c33a394e39f71430fb46990f6cf5d0c4aa176ae8d3d16",
+      "size": 908383
+    },
+    {
+      "path": "dist/677.js",
+      "sha256": "0707e7577b3c260ada0bf1a032a05ff0dbec00634cb2dbf1bfbe7d2b56ab2ae5",
+      "size": 133871
+    },
+    {
+      "path": "dist/773.css",
+      "sha256": "786bed03c22a657edb0ef67d1f9ea5cf9d6772c3f4e6adcfc0642dbda916ca08",
+      "size": 614
+    },
+    {
+      "path": "dist/773.js",
+      "sha256": "9d5c79575c851eba800d4f188fe8464c3fc1ecce51a580802d225926126141bf",
+      "size": 87697
+    },
+    {
+      "path": "dist/780.css",
+      "sha256": "9164e6621ee2630146137a04bfc2d2f418c04b3e5d3cfcf07653c356f1322c63",
+      "size": 4332
+    },
+    {
+      "path": "dist/780.js",
+      "sha256": "12bebcc0e0acb15ce37a9fe0a9dc35583491d381c566b52d18ff2c114e637503",
+      "size": 139
+    },
+    {
+      "path": "dist/873.css",
+      "sha256": "2d3d3d24d6f8b32bc3de4033f82e7e4541df933a6a20f9cc98c1a005ef0b879d",
+      "size": 15248
+    },
+    {
+      "path": "dist/873.js",
+      "sha256": "97ec61d71931859d26f2be8f355d26601a774771411ce412b9341498dc0f9fb5",
+      "size": 247730
+    },
+    {
+      "path": "dist/906.js",
+      "sha256": "ea4960065e7cd0f8e6f341d3a93809bb8b9c44c5a8dd45ed83085aa0ff5ee381",
+      "size": 487
+    },
+    {
+      "path": "dist/925.js",
+      "sha256": "d6ca152e6f3c795c5d8d54d3e257701e758e1e7ef55b1631342b159ef3d080cc",
+      "size": 607786
+    },
+    {
+      "path": "dist/927.js",
+      "sha256": "a3bb78d10982e7385d66907438a9f9b3404fe70566178d8def67fc1837c508ae",
+      "size": 96622
+    },
+    {
+      "path": "dist/favicon.svg",
+      "sha256": "fb3ab542e4b6654d039f64032a4b0038418e972684ec44269a888a01edb5e0b2",
+      "size": 1896
+    },
+    {
+      "path": "dist/iconfont.js",
+      "sha256": "ce3d7087158c5ef2f3baf7bdd0596766bfd5a163071f8c1de53aaec471803979",
+      "size": 244390
+    },
+    {
+      "path": "dist/index.css",
+      "sha256": "78e5f66c5b245243ef83e0481d2c1af56d419cf52659a32d93c73039c97396a2",
+      "size": 235
+    },
+    {
+      "path": "dist/index.html",
+      "sha256": "c3f7c432fbc25a03fef9d0bce4ed4e085a0b49d09235d692208f759e291fb082",
+      "size": 709
+    },
+    {
+      "path": "dist/main.css",
+      "sha256": "b4ac272469d657385ee77a643696f33c52e7c17a4265d13699277170363fcf4a",
+      "size": 3238
+    },
+    {
+      "path": "dist/main.js",
+      "sha256": "05a36b19e801d99589ab75e59ed54e61c1352b2b720d55b542bc81a0319ca88d",
+      "size": 566273
+    },
+    {
+      "path": "dist/plugins/macro/dist/main.css",
+      "sha256": "f72a617af98fd2e56c1853c1eda6ca13aa7b5d29667f5a09930579b494bae940",
+      "size": 1718
+    },
+    {
+      "path": "dist/plugins/macro/dist/main.js",
+      "sha256": "502a2297162f92f1f0c297f9036feffd9d2602cdb676fa9268c0016672abfb53",
+      "size": 16647
+    },
+    {
+      "path": "dist/plugins/macro/icons/macro.svg",
+      "sha256": "09f86897f81f83b83d5c9606b3e5c0c133793c2a1020043a0f9ac9d508b2b2c1",
+      "size": 2113
+    },
+    {
+      "path": "dist/plugins/macro/manifest.json",
+      "sha256": "ff5b0fdcbb1153cacc2cbcb213fa28943546ac1579124c750bc8e5859d74f2c0",
+      "size": 314
+    },
+    {
+      "path": "dist/plugins/plugins.json",
+      "sha256": "63896eed3277d935268e9ab9682e175477ac81bb9e1603597f2e5b151da27275",
+      "size": 58
+    },
+    {
+      "path": "dist/plugins/revit-library/dist/main.css",
+      "sha256": "098959604f7de26671e9197fd7ec033c7c0be2eb8e9b66e45afbd5f9f027c9db",
+      "size": 2094
+    },
+    {
+      "path": "dist/plugins/revit-library/dist/main.js",
+      "sha256": "57c54a745f8af6b08dc57cf82cc182e8a7924ec769e1fd911647b762d3300605",
+      "size": 26426
+    },
+    {
+      "path": "dist/plugins/revit-library/icons/revit-library.svg",
+      "sha256": "31ae32fb4976a7945fe8f89cf0f9204fc60c9bf2b1930a811f7b76e768f48759",
+      "size": 343
+    },
+    {
+      "path": "dist/plugins/revit-library/manifest.json",
+      "sha256": "80628f9df5cad1a2ddca6430a799c1334050156d1c4cf426c84f6aea09a4ab48",
+      "size": 318
+    },
+    {
+      "path": "dist/plugins/visual-programming/dist/main.css",
+      "sha256": "68e529fd1c8965b4a717428de3e0c3c475b26a366be69356b6c1f8e2fb218d53",
+      "size": 3804
+    },
+    {
+      "path": "dist/plugins/visual-programming/dist/main.js",
+      "sha256": "d0f46e066ee5e1fdc4e6ae39df2c2b68390b5ecc6f4470d36d42635ff12d73f1",
+      "size": 3186862
+    },
+    {
+      "path": "dist/plugins/visual-programming/icons/visual-programming.svg",
+      "sha256": "0bbd7ee8f9c7abc62389d3703f8e937240c8d656de33c875f2641a1171f25f8e",
+      "size": 672
+    },
+    {
+      "path": "dist/plugins/visual-programming/manifest.json",
+      "sha256": "aa6cdb371a0d15ddf784370d6daa6187e3ba7ec04231bc1f564b45c0e83803d7",
+      "size": 309
+    },
+    {
+      "path": "dist/videos.json",
+      "sha256": "bcd8452e75244c7b883b3ee4ad83fd8b31395dd17618cd2eae28422a0d58e1db",
+      "size": 3126
+    }
+  ]
+}
