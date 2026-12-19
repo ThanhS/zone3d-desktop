@@ -6,7 +6,7 @@
 //   - Tu chay daemon @chili3d/mcp (cau noi toi trang, cong 17373).
 //   - Tu chay may chu MCP qua HTTP o 127.0.0.1:17374/mcp, can header
 //     Authorization: Bearer <token>. Token sinh ngau nhien, luu o
-//     %APPDATA%/Chili3D/mcp-token.txt (chi may nay doc duoc).
+//     %APPDATA%/chili3d-desktop/mcp-token.txt (chi may nay doc duoc).
 //   - Menu AI > Chep cau hinh MCP: lay cau hinh JSON (giong nut "Chep cau hinh"
 //     cua VNSKET) roi chep vao clipboard de dan vao tro ly AI.
 //
@@ -16,8 +16,8 @@
 //   - spawn npx.cmd can shell:true tren Windows, neu khong ENOENT.
 //   - Chi cho chay 1 ban (single instance lock): bam dup nhieu lan khong sinh
 //     them tien trinh ma khong co cua so.
-//   - Ghi log vao %APPDATA%/Chili3D/main.log de lan sau chuan doan duoc.
-const { app, BrowserWindow, Menu, clipboard, dialog, ipcMain, shell } = require("electron");
+//   - Ghi log vao %APPDATA%/chili3d-desktop/main.log de lan sau chuan doan duoc.
+const { app, BrowserWindow, Menu, clipboard, dialog, ipcMain, nativeImage, shell } = require("electron");
 const { spawn } = require("child_process");
 const http = require("http");
 const https = require("https");
@@ -374,6 +374,7 @@ ipcMain.handle("chili3d:check-for-update", () => checkForUpdate());
 // Plugin "Thu vien Revit": API doc kho .RFA cuc bo (chi metadata, khoa trong
 // thu muc kho). Chi dang ky IPC, khong mo cong HTTP moi.
 require("./revit-library-api.cjs").registerRevitLibraryApi(ipcMain);
+require("./material-library-api.cjs").registerMaterialLibraryApi(ipcMain, nativeImage);
 
 function buildMenu() {
   const template = [

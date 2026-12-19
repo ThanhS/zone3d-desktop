@@ -1,4 +1,4 @@
-// Chili3D MCP over HTTP - giong VNSKET: may chu MCP chay trong app, AI noi qua
+// Zone3D MCP over HTTP - giong VNSKET: may chu MCP chay trong app, AI noi qua
 //   POST http://127.0.0.1:17374/mcp  +  header  Authorization: Bearer <token>
 // Token sinh ngau nhien lan dau, luu o --token-file (mac dinh ~/.chili3d-desktop/mcp-token.txt).
 // May chu nay chi la cua truoc: moi tool goi thang vao daemon cua @chili3d/mcp
@@ -20,8 +20,8 @@ const { CallToolRequestSchema, ListToolsRequestSchema } = require("@modelcontext
 const PREFIX = "chili3d_";
 const VERSION = "0.8.0";
 const GUIDE = [
-  "Chili3D MCP over HTTP. The page (Electron app) is the only thing that touches the document.",
-  "Call chili3d_status first. If no page is connected, ask the user to open the Chili3D desktop app.",
+  "Zone3D MCP over HTTP. The page (Electron app) is the only thing that touches the document.",
+  "Call chili3d_status first. If no page is connected, ask the user to open the Zone3D desktop app.",
   "Drawing ops are millimetres; angles are degrees.",
 ].join("\n");
 
@@ -73,13 +73,13 @@ const BOOTSTRAP = [
   {
     name: `${PREFIX}open`,
     description:
-      "Report how to connect a Chili3D page. The Electron desktop app opens its own page automatically; ask the user to open it if chili3d_status reports no connected page.",
+      "Report how to connect a Zone3D page. The Electron desktop app opens its own page automatically; ask the user to open it if chili3d_status reports no connected page.",
     inputSchema: { type: "object", properties: {} },
   },
   {
     name: `${PREFIX}status`,
     description:
-      "Report whether a Chili3D page is connected, which port the bridge is on, and how many tools the page offers.",
+      "Report whether a Zone3D page is connected, which port the bridge is on, and how many tools the page offers.",
     inputSchema: { type: "object", properties: {} },
   },
 ];
@@ -136,8 +136,8 @@ function createMcpServer() {
         const health = await daemonStatus().catch(() => null);
         return text(
           health?.connected
-            ? `Chili3D page is connected (bridge port ${health.port}).`
-            : "No Chili3D page is connected. Ask the user to open the Chili3D desktop app.",
+            ? `Zone3D page is connected (bridge port ${health.port}).`
+            : "No Zone3D page is connected. Ask the user to open the Zone3D desktop app.",
         );
       }
       if (name === `${PREFIX}status`) return text(JSON.stringify(await daemonStatus(), null, 2));
