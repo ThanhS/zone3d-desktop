@@ -1,0 +1,13 @@
+{
+    "author": {
+        "name": "Zone3D"
+    },
+    "css": "dist/main.css",
+    "description": "PCCC: ve bo tri phong chay chua chay tham khao (sprinkler, dau bao, EXIT, binh, tu hong nuoc) va bang khoi luong",
+    "engines": {
+        "chili3d": ">=0.6"
+    },
+    "main": "dist/main.js",
+    "name": "PCCC",
+    "version": "1.0.0"
+}
