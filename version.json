@@ -1,38 +1,23 @@
 {
-  "version": "1.3.2",
-  "notes": "Zone3D v1.3.2: them doi ten tung du an (bam dup ten tab hoac nut but chi tren tab/the Recent, luu ben), sua loi bam fit khung hinh khi document co node khong co hinh hoc hop le (folder/wire/node rong).",
+  "version": "1.3.5",
+  "notes": "Zone3D v1.3.5: doi het chu Chili3D hien thi thanh Zone3D; Agent Live xem AI ve truc tiep tung vat; plugin PCCC bo tri sprinkler/bao chay/EXIT/binh/ho nuoc + bang khoi luong. Gom ca v1.3.4 (plugin Kho vat lieu Nano/Lam/Tran).",
   "requiresFullInstall": false,
   "downloadUrl": "https://github.com/ThanhS/zone3d-desktop",
   "files": [
     {
-      "path": "main.js",
-      "sha256": "9d981f2deaa136cd13fdc67057de3ba9c3394b1b4cad64c962e990af41195723",
-      "size": 20610
-    },
-    {
-      "path": "preload.js",
-      "sha256": "7b8986d9fdbc7822bad03990f4900ae564f3312f4737055657755ce4ac3b503f",
-      "size": 564
-    },
-    {
-      "path": "mcp-http-server.cjs",
-      "sha256": "5209441b77c040d1731942d0bc5e5103a7c25a667ae0ebecbfe520c6677b3d4c",
-      "size": 10479
-    },
-    {
-      "path": "revit-library-api.cjs",
-      "sha256": "2bca6b208cadaff8917ada88e107fe17a94e5da10757fb9a3bdb4974d172e83a",
-      "size": 4977
-    },
-    {
-      "path": "package.json",
-      "sha256": "9661255c3f37b74717ffff98b814ce7d9053aa09f9b9e987ab0bdcb152d8e4f8",
-      "size": 431
-    },
-    {
       "path": "dist/101.js",
       "sha256": "72e860b46015f202b8cc394a0b17a3cb5cccfccc3dbdfac4be13f17ddebdd9bc",
       "size": 185092
+    },
+    {
+      "path": "dist/299.css",
+      "sha256": "2d3d3d24d6f8b32bc3de4033f82e7e4541df933a6a20f9cc98c1a005ef0b879d",
+      "size": 15248
+    },
+    {
+      "path": "dist/299.js",
+      "sha256": "e6bea6221a5ad5b616d4c586efde9cf21ddd25752870fe3b9c493e95ff559172",
+      "size": 255321
     },
     {
       "path": "dist/398.js",
@@ -66,8 +51,8 @@
     },
     {
       "path": "dist/677.js",
-      "sha256": "0707e7577b3c260ada0bf1a032a05ff0dbec00634cb2dbf1bfbe7d2b56ab2ae5",
-      "size": 133871
+      "sha256": "51294a011b49e18b0a18ba2944e70ce3e5891e986abf253ad19b96b5cf500e24",
+      "size": 133869
     },
     {
       "path": "dist/773.css",
@@ -96,18 +81,8 @@
     },
     {
       "path": "dist/872.js",
-      "sha256": "5f91c7aeda6f31240097637ceb9b15df4eb4adbc8984fcc6e4c2e328e30a6925",
-      "size": 122253
-    },
-    {
-      "path": "dist/873.css",
-      "sha256": "2d3d3d24d6f8b32bc3de4033f82e7e4541df933a6a20f9cc98c1a005ef0b879d",
-      "size": 15248
-    },
-    {
-      "path": "dist/873.js",
-      "sha256": "97ec61d71931859d26f2be8f355d26601a774771411ce412b9341498dc0f9fb5",
-      "size": 247730
+      "sha256": "4ee0dff723bcd78a96581d51a89f8ac27a02a0200df48e4249909a45480dbe2b",
+      "size": 122273
     },
     {
       "path": "dist/906.js",
@@ -141,8 +116,8 @@
     },
     {
       "path": "dist/index.html",
-      "sha256": "c3f7c432fbc25a03fef9d0bce4ed4e085a0b49d09235d692208f759e291fb082",
-      "size": 709
+      "sha256": "29ba825ffb7cd4afbf8e1cd13ddef14bd00ca31240229a35ffe87855219ff8cd",
+      "size": 688
     },
     {
       "path": "dist/main.css",
@@ -151,8 +126,8 @@
     },
     {
       "path": "dist/main.js",
-      "sha256": "89505e45e37000c3a18d267a572f41ff84c68b106b89f1e145bb57241780e676",
-      "size": 566392
+      "sha256": "d17c7bba9a5030e2ae4ae22b37bd926facc034f98fddb5a6031d831fa8239e63",
+      "size": 566416
     },
     {
       "path": "dist/plugins/macro/dist/main.css",
@@ -171,13 +146,53 @@
     },
     {
       "path": "dist/plugins/macro/manifest.json",
-      "sha256": "ff5b0fdcbb1153cacc2cbcb213fa28943546ac1579124c750bc8e5859d74f2c0",
-      "size": 314
+      "sha256": "c96b5e73d560715b74a0a27bc681e2ec8d665d69274e67d9c114ad454baf86dd",
+      "size": 307
+    },
+    {
+      "path": "dist/plugins/material-library/dist/main.css",
+      "sha256": "33fc4e43457f7d175f4850fd18ded1b6ff0f54b1434485d121d56b608990b8d5",
+      "size": 2428
+    },
+    {
+      "path": "dist/plugins/material-library/dist/main.js",
+      "sha256": "ef3d3ddf9b5233e0493912e0a7581ce61f16c489f5a9f444673286c28437e60d",
+      "size": 16298
+    },
+    {
+      "path": "dist/plugins/material-library/icons/material-library.svg",
+      "sha256": "5771f3275ff7a559045b705895dd85239cbad21fa1bf6ef755bbaf81c41ccc43",
+      "size": 467
+    },
+    {
+      "path": "dist/plugins/material-library/manifest.json",
+      "sha256": "abc78414c05c3880fe567a5546468760a6256e54c69a7eaac98e30135e58f680",
+      "size": 247
+    },
+    {
+      "path": "dist/plugins/pccc/dist/main.css",
+      "sha256": "0f8002f6d8176f413c04ed173b7ef75010ab5b66bf8c576e7c1a5a90f8657680",
+      "size": 1979
+    },
+    {
+      "path": "dist/plugins/pccc/dist/main.js",
+      "sha256": "f2c0b0c165b60d0dff30e20696274054da2f38c1b3bf260052f023de058a06cb",
+      "size": 35009
+    },
+    {
+      "path": "dist/plugins/pccc/icons/pccc.svg",
+      "sha256": "c582adfd88c94eb8095c78ed7ec0717b50cb3bbc526d4c754b283c08eed0f48f",
+      "size": 464
+    },
+    {
+      "path": "dist/plugins/pccc/manifest.json",
+      "sha256": "570adb1ab444f83ec3e9645d6b852e1161b7134c0adb79c91529089b7a086945",
+      "size": 337
     },
     {
       "path": "dist/plugins/plugins.json",
-      "sha256": "63896eed3277d935268e9ab9682e175477ac81bb9e1603597f2e5b151da27275",
-      "size": 58
+      "sha256": "9c8fb56e7629c944a66b75bee0133044f6289b7cbf5dcee66365d73717d95be6",
+      "size": 84
     },
     {
       "path": "dist/plugins/revit-library/dist/main.css",
@@ -216,13 +231,43 @@
     },
     {
       "path": "dist/plugins/visual-programming/manifest.json",
-      "sha256": "aa6cdb371a0d15ddf784370d6daa6187e3ba7ec04231bc1f564b45c0e83803d7",
-      "size": 309
+      "sha256": "14dbc3e1e114a091b0d83fcf118a8de3b05f42c228df691339e103e660b71eab",
+      "size": 302
     },
     {
       "path": "dist/videos.json",
-      "sha256": "bcd8452e75244c7b883b3ee4ad83fd8b31395dd17618cd2eae28422a0d58e1db",
-      "size": 3126
+      "sha256": "629545394e79d492822c5afd49c463755781978b474468ac0131705d29ce1ecd",
+      "size": 94
+    },
+    {
+      "path": "main.js",
+      "sha256": "0fc8bf6d00c3891aa639bc1e093d9be779a2b77b84351c11b12a12074154f12a",
+      "size": 20727
+    },
+    {
+      "path": "material-library-api.cjs",
+      "sha256": "a7ef1a29859ffaeefaab33e3b9d3085f963b6fd813ef04a5b99cef6f78ca96c9",
+      "size": 11039
+    },
+    {
+      "path": "mcp-http-server.cjs",
+      "sha256": "13b09a3b839c942a1639e79b983f1f081e7869f662efd1adef360cba62d2d810",
+      "size": 10471
+    },
+    {
+      "path": "package.json",
+      "sha256": "3d85923843d201cc6767bddc69edaa2859d047985e8e733a4443ff2031f97feb",
+      "size": 431
+    },
+    {
+      "path": "preload.js",
+      "sha256": "0ad0114d56c67f796681d5ce2f6c8513bcff9f67430e8f1df1054b97e8797f29",
+      "size": 925
+    },
+    {
+      "path": "revit-library-api.cjs",
+      "sha256": "2bca6b208cadaff8917ada88e107fe17a94e5da10757fb9a3bdb4974d172e83a",
+      "size": 4977
     }
   ]
 }
