@@ -78,7 +78,7 @@ export class Home extends HTMLElement {
             this.links(),
             div({
                 className: style.attribution,
-                textContent: "Zone3D dựa trên Chili3D (AGPL-3.0)",
+                textContent: "Zone3D — phần mềm mã nguồn mở (AGPL-3.0)",
             }),
         );
     }
@@ -170,7 +170,7 @@ export class Home extends HTMLElement {
             a(
                 {
                     className: style.socialItem,
-                    href: "https://github.com/xiangechen/chili3d",
+                    href: "https://github.com/ThanhS/zone3d-desktop",
                     target: "_blank",
                     rel: "noopener noreferrer",
                 },

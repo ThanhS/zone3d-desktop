@@ -1,0 +1,19 @@
+{
+    "author": "Zone3D",
+    "description": "PCCC plugin: reference fire-protection layout (sprinkler, detectors, EXIT, extinguishers, hydrant cabinets) with quantity table",
+    "keywords": [
+        "chili3d",
+        "plugin",
+        "pccc",
+        "fire-protection",
+        "sprinkler"
+    ],
+    "main": "extension.js",
+    "name": "pccc",
+    "scripts": {
+        "build": "rspack build",
+        "package": "npm run build && node ../scripts/package-plugin.mjs dist/pccc.chiliplugin manifest.json icons dist"
+    },
+    "type": "module",
+    "version": "1.0.0"
+}

@@ -2,6 +2,14 @@
 
 Zone3D la ban desktop ca nhan (tieng Viet) dua tren [Chili3D](https://github.com/xiangechen/chili3d), phat hanh theo giay phep AGPL-3.0 (xem LICENSE). Ghi cong tac gia Chili3D goc duoc giu nguyen.
 
+## v1.3.5 (2026-12-19)
+- Doi het chu Chili3D hien thi cho nguoi dung thanh Zone3D (UI, menu, HDSD, manifest plugin, ten che do dieu huong kem migration). Giu attribution AGPL-3.0 trong LICENSE/README va thu muc du lieu cu de khong mat token/du lieu.
+- Agent Live: khi AI ve qua MCP (run_program), tung vat hien dan theo thu tu kem highlight, panel tien do goc duoi-trai, nut bat/tat + toc do, camera tu fit. Replay toi da ~10 giay, khong ban undo.
+- Plugin PCCC: nhap dai/rong/cao + loai khong gian, tu bo tri sprinkler, dau bao khoi/nhiet, den EXIT/su co, binh chua chay, tu/hong nuoc, ong chinh/nhanh; bang khoi luong copy/CSV. Bo tri tham khao theo TCVN 7336/5738, can tham duyet PCCC truoc khi thi cong.
+
+## v1.3.4 (2026-12-18)
+- Plugin Kho vat lieu: doc kho Nano/Lam/Tran cuc bo (mac dinh `D:\Kho Zone 3D`), cat van, ap len vat dang chon, chinh repeat. Anh kho khong nam trong repo.
+
 ## v1.3.0 (2026-12-17)
 - Doi ten Chili3D -> Zone3D, icon moi.
 - Theme nen xanh neon anh hong.

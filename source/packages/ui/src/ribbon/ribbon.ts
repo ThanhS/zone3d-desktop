@@ -212,7 +212,7 @@ export class RibbonUI extends HTMLElement {
         return div(
             { className: style.right },
             a(
-                { href: "https://github.com/xiangechen/chili3d", target: "_blank" },
+                { href: "https://github.com/ThanhS/zone3d-desktop", target: "_blank" },
                 svg({ title: "Github", className: style.icon, icon: "icon-github" }),
             ),
         );

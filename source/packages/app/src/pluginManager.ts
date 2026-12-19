@@ -304,7 +304,7 @@ export class PluginManager implements IPluginManager {
         if (manifest.engines?.chili3d) {
             const currentVersion = __APP_VERSION__;
             if (!this.satisfiesVersion(currentVersion, manifest.engines.chili3d)) {
-                errors.push(`Chili3D version ${currentVersion} does not satisfy ${manifest.engines.chili3d}`);
+                errors.push(`Zone3D version ${currentVersion} does not satisfy ${manifest.engines.chili3d}`);
             }
         }
 

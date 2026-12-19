@@ -1,0 +1,13 @@
+{
+    "name": "Visual Programming Plugin",
+    "version": "1.0.0",
+    "description": "A Grasshopper-style visual programming plugin for Zone3D",
+    "main": "dist/main.js",
+    "css": "dist/main.css",
+    "author": {
+        "name": "Zone3D"
+    },
+    "engines": {
+        "chili3d": ">=0.6"
+    }
+}

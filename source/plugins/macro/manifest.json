@@ -1,0 +1,13 @@
+{
+    "name": "Macro Plugin",
+    "version": "1.0.0",
+    "description": "A macro plugin for Zone3D that allows users to create, edit and run macros",
+    "main": "dist/main.js",
+    "css": "dist/main.css",
+    "author": {
+        "name": "Zone3D"
+    },
+    "engines": {
+        "chili3d": ">=0.6"
+    }
+}
