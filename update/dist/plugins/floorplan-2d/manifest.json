@@ -1,0 +1,1 @@
+{"author":{"name":"Zone3D"},"css":"dist/main.css","description":"Mat bang 2D -> 3D: ve tuong, dat cua di/cua so tren mat bang 2D roi dung khoi 3D, sua 2D dung lai","engines":{"chili3d":">=0.6"},"main":"dist/main.js","name":"Mặt bằng 2D → 3D","version":"0.1.0"}
